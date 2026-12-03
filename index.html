@@ -14,8 +14,8 @@
       rel="icon"
       href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23000'/%3E%3Crect x='12' y='5' width='8' height='15' fill='%23fff'/%3E%3Crect x='12' y='22.5' width='8' height='5' fill='%23fff'/%3E%3C/svg%3E"
     />
-    <script type="module" crossorigin src="./assets/index-arR8NMHl.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-BTYSWnzR.css">
+    <script type="module" crossorigin src="./assets/index-B67dUNcZ.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-4sN45t0b.css">
   </head>
   <body>
     <!-- The page lives inside the logo: its white frame and its "am." tab stay on screen. -->
@@ -56,7 +56,13 @@
           </div>
           <p class="hero-role">DJ <span aria-hidden="true">|</span> Producer</p>
           <ul class="hero-facts"></ul>
-          <p class="hero-cue">Scroll</p>
+          <!-- The way in: it has to be seen at once, and a tap on it runs the zoom for you. -->
+          <button class="hero-cue" type="button">
+            <span class="label">Scroll to zoom in</span>
+            <svg class="hero-cue-arrow" viewBox="0 0 24 40" aria-hidden="true">
+              <path d="M12 0v36M2 25l10 11 10-11" fill="none" stroke="currentColor" stroke-width="4.5" />
+            </svg>
+          </button>
         </div>
       </section>
 
