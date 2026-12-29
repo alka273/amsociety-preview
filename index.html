@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" class="loading">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
@@ -14,8 +14,8 @@
       rel="icon"
       href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23000'/%3E%3Crect x='12' y='5' width='8' height='15' fill='%23fff'/%3E%3Crect x='12' y='22.5' width='8' height='5' fill='%23fff'/%3E%3C/svg%3E"
     />
-    <script type="module" crossorigin src="./assets/index-B67dUNcZ.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-4sN45t0b.css">
+    <script type="module" crossorigin src="./assets/index-aBP4TZpV.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-21Evo8RU.css">
   </head>
   <body>
     <!-- The page lives inside the logo: its white frame and its "am." tab stay on screen. -->
@@ -50,12 +50,25 @@
               muted
               loop
               playsinline
-              preload="metadata"
+              preload="auto"
               aria-label="Live footage of am.SOCIETY: festival crowds, pyrotechnics and the stage with their logo"
             ></video>
           </div>
           <p class="hero-role">DJ <span aria-hidden="true">|</span> Producer</p>
           <ul class="hero-facts"></ul>
+          <!-- While the stage film is still on its way: a ring that fills and counts, in the place
+               where the scroll cue appears once everything is there. Scrolling waits until then. -->
+          <div class="hero-load" role="status">
+            <span class="hero-load-ring">
+              <svg viewBox="0 0 64 64" aria-hidden="true">
+                <circle class="ring-track" cx="32" cy="32" r="24" />
+                <circle class="ring-fill" cx="32" cy="32" r="24" pathLength="100" />
+                <circle class="ring-spin" cx="32" cy="32" r="30" pathLength="100" />
+              </svg>
+              <span class="hero-load-num" aria-hidden="true">0</span>
+            </span>
+            <span class="hero-load-text">Loading</span>
+          </div>
           <!-- The way in: it has to be seen at once, and a tap on it runs the zoom for you. -->
           <button class="hero-cue" type="button">
             <span class="label">Scroll to zoom in</span>
